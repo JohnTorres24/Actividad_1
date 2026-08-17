@@ -1,2 +1,2 @@
-public class Motocicleta {
-}
+public class Motocicleta extends Vehiculo {
+    }

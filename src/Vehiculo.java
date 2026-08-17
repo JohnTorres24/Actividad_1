@@ -17,8 +17,8 @@ private double precioBase;
         this.precioBase = precioBase;
     }
 
-    public int getAnio() {
-        return anio;
+    public String getAnio() {
+        return "hola soy el anio";
     }
 
     public void setAnio(int anio) {
@@ -26,7 +26,7 @@ private double precioBase;
     }
 
     public String getMarca() {
-        return marca;
+        return "hola soy marca";
     }
 
     public void setMarca(String marca) {
@@ -34,7 +34,7 @@ private double precioBase;
     }
 
     public String getModelo() {
-        return modelo;
+        return "hola soy modelo";
     }
 
     public void setModelo(String modelo) {
@@ -42,15 +42,15 @@ private double precioBase;
     }
 
     public String getPlaca() {
-        return placa;
+        return "hola soy placa";
     }
 
     public void setPlaca(String placa) {
         this.placa = placa;
     }
 
-    public double getPrecioBase() {
-        return precioBase;
+    public String getPrecioBase() {
+        return "hola soy precioBase";
     }
 
     public void setPrecioBase(double precioBase) {
